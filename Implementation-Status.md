@@ -1,24 +1,22 @@
 # 현재 구현 상태
 
-정리 기준: 2026-09-29. 이 페이지는 게시·탐색용 보기다. 캐논·결정 기록·승인 명세가 현재 동작과 승인 범위를 소유한다.
+정리 기준: 2026-10-01. 이 위키는 게시·탐색용 보기다. 캐논·결정 기록·승인 명세가 실제 동작과 승인 범위를 소유한다.
 
-GPT-6 작업자로 후속 구현과 재시도를 진행했다. 최종 C3 R11 실행 모드 집중 시험은 15/15 통과이며 실제 종료값 0, 실패·건너뜀·판정 불가·시험 이름 차이/중복·입력 884개 전후 지문 차이는 0이다. 루나의 독립 검수와 아스트라의 제한 증거 수용을 완료했다. 두 실제 취소 사례는 각각 183개 관찰 항목을 비교했다. 실제 임시 묶음의 메모리·실행 객체 부재는 관측의 한계이며 전체 실제 게임 세션 보존을 주장하지 않는다.
+[C3·C4 문서 게시 근거 색인](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/verification/2026-10-01-c3-c4-publication-evidence-index.md)과 [변경 요청 #4](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/4)를 병합했다. 승인·독립 검수 문서 95개만 게시했으며, 게임 코드·자산·설정·원시 Unity 결과와 QA 실행 도구는 게시하지 않았다. 역사적 원본과 게시본의 줄바꿈 차이는 [바이트 대응표](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/verification/2026-10-01-c3-c4-publication-byte-map.md)에 기록했다.
 
-| 범위 | 현재 상태 | 범위와 남은 작업 |
+| 범위 | 현재 상태 | 판정 경계 |
 |---|---|---|
 | C1 저장 초기화 | 당시 범위 검증·수용 | 디스크 전용. 실제 메뉴 실행은 별도 |
 | C2 메모리·입력 전환 | 당시 범위 검증·수용 | 독립 객체 구성의 당시 소스 증거 |
 | C2R 재시작 복구 | 당시 범위 검증·수용 | 별도 작업자 증거 |
-| C3L 및 초기 하위 구현 | 기존 역사 증거 보존 | 이전 613개 회귀와 하위 21/21을 새 최종 소스 전체 통과로 재사용하지 않음 |
-| C3 상위 소유자·취소·재무장 | 구현 및 최종 실행 모드 집중 15/15 통과 | 최종 편집 모드 240개와 내부 377행/91사례, 필수 562/51/610 회귀 및 최종 독립 검수는 미완료 |
-| C3 전체·C4 | 미수용 | C3 AC007/008은 Open/Not Verified, C4는 Review. 실제 C1/C2 실행으로 확장하지 않음 |
-| 최초 게임 코드 게시 | 검토 단계 | 파일별 승인·현재 바이트 증거 공백을 해소해야 함. 문서 병합을 실행 가능한 게임 코드 게시로 표시하지 않음 |
+| C3L 관찰 단위 | 기존 범위 검증·수용 | 이후 C4 소스 전체의 검증을 대신하지 않음 |
+| C3 R11 상위 소유자·취소·재무장 | C4 진입 전 선행 단계 수용 | 당시 집중 91·149·15와 필수 562·51·610 통과. 마지막 610건은 당시 C3 소스의 역사적 결과 |
+| C4 초기화 실행 연결 | 정확 구현·QA 계약 Approved, 현재 v15 순차 검증 8/9 부분 통과 | 집중 139·32·5와 기존 행렬 91·나머지 149·실행 15·편집 562·작업자 51 통과. 마지막 실행 모드 610건은 진행 중 |
+| C3/C4 공동 최종 수용 | 미완료 | `AC-M5D7QC3-007/008`과 C4 전체 기준은 마지막 실행, 원시 결과 대조, 루나 독립 검수, 아스트라 별도 수용을 기다림 |
+| 최초 게임 코드 게시 | 미승인 | 489개 초기 후보의 직접 바이트 근거 61·공백 428과 C4 변경·신규 파일을 파일별로 대조 중. 깨끗한 복제의 Unity 검증과 정확한 게시 허용 목록이 필요 |
 
-R6~R10의 실제 실패 XML·원본 바이트·관측·독립 결과 검토는 보존한다. R11은 시험 위치, 초기 입력 준비와 연속 프레임 소비, 정확 관찰 타입을 보정한 최종 실행 증거다. 제품 런타임·조립·설정은 변경하지 않았다.
+앞선 C4 v15 여덟 실행에서는 원시 XML 실패·건너뜀·판정보류, 실제 Unity·QA 도구·바깥 종료값, 실행 전후 동결 입력 지문 차이가 0으로 보고됐고 루나가 각 부분을 독립 검수했다. 이 결과를 C4 전체 수용으로 확대하지 않는다. 마지막 610건은 현재 C4 소스에서 실행 중이며 완료 후 별도 문서 변경 요청과 위키 갱신으로 결과를 연결한다.
 
-솔은 gpt-6-sol, 루나는 gpt-6-luna다. 현재 도구에 gpt-6-terra가 없어 테라 구현 역할은 별도 gpt-6-sol 작업자가 맡았다. 5.6 호출·재개·유료 우회는 없다. 모델 전환 표준은 [변경 요청 #2](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/2)로 원격 병합했고 [개발 모델](Development-Model)을 갱신했다.
+모델 배정은 아스트라 `gpt-6-astra`, 설계 솔 `gpt-6-sol`, 구현 역할 테라는 별도 `gpt-6-sol`, 독립 검수 루나 `gpt-6-luna`다. 현재 도구에 `gpt-6-terra`가 없어 그 식별자를 사용하지 않는다. 새 작업에 GPT-5.6은 호출하지 않는다. [개발 모델](Development-Model)에 현재 운영 기준을 정리했다.
 
-[승인 계약](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/specs/work-contracts/2026-09-28-vd09-m5d7q-c3-confirmation-owner.md), [독립 R11 결과 검수](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/verification/2026-09-29-c3-r11-play-focused-r1-luna-result-review.md), [제한 증거 수용](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/approvals/2026-09-29-c3-r11-play-focused-partial-acceptance.md)를 함께 확인한다.
-
-후속 문서·데이터 137개는 [변경 요청 #3](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/3)으로 병합했다. 병합 개정은 `4d864484f75939dcf9c93c055d296613cf1ba1dd`이다.
-
+[이전 문서 병합 #3](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/3)과 당시의 위키 기록은 역사로 유지한다. 이번 [문서 병합 #4](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/4)의 원격 개정은 `84f7d2e96530eee1047069f089bb03b7364ad84b`다.
