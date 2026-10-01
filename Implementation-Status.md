@@ -13,10 +13,12 @@
 | C3 R11 상위 소유자·취소·재무장 | 선행 단계 수용 후 C4와 공동 최종 수용 | 기존 선행 결과와 현재 v19 소스의 C3 AC007/008 공동 검증을 구분 |
 | C4 초기화 실행 연결 | 현재 v19 승인 계약 범위 검증·수용 | v15 순차 검증 9/9 완료. 집중 139·32·5, 선행 91·149·15, 필수 562·51·610 통과 |
 | C3/C4 공동 최종 수용 | 완료 | C3 AC007/008과 C4 AC001..010을 아스트라가 명시적으로 판정. 원시 도구 결과의 `WholeAccepted=false`는 보존 |
-| 최초 게임 코드 게시 | 미승인 | 초기 출처 공백 428개, 기존 변경 10개 파일의 과거 바이트 전이 14개, 원격 재대조, 깨끗한 복제 검증, 파일별 허용 목록 필요 |
+| 최초 게임 코드 게시 | 미승인 | 현재 501개 후보의 바이트를 새 기준으로 조사 중. 과거 공백 428개와 전이 14개 보존. v2 독립 최종 검수·제한 수용·파일별 허용 목록·깨끗한 복제 검증 필요 |
+
+[ADR-0038](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/adr/0038-forward-provenance-for-initial-code-publication.md)에 따라 현재 후보 바이트를 새 독립 출처 기준으로 삼기로 했다. [문서 변경 요청 #6](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/6)은 이 결정과 [승인된 읽기 전용 계약](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/specs/work-contracts/2026-10-01-initial-code-publication-forward-provenance.md), [v1 실패 결과](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/verification/2026-10-01-initial-code-publication-forward-provenance-result-luna-review.md), [v2 검증 인계](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/handoffs/2026-10-01-forward-provenance-v2-verification-checkpoint.md) 등 문서 16개만 병합했다. v2 원장의 루나 최종 독립 검수는 사용량 한도로 미완료이며 아스트라 제한 수용과 코드 게시 허용은 없다. 원시 자료와 게임 코드는 원격에 게시하지 않았다.
 
 현재 C4 v15 아홉 실행의 시험 건수 합계는 1,654/1,654 통과했다. 서로 겹치는 선택을 합산했으므로 고유 시험 수가 아니다. C4 필수 행 188/188과 기존 C3 내부 행 377/377이 일치했고, 실패·건너뜀·판정보류와 실제 Unity·QA 도구·바깥 종료값, 입력 1,084개 경로의 전후 차이는 모두 0이었다. 루나 독립 검수의 P0/P1은 0/0이다. 이 수용은 현재 동결 소스의 계약·증거 범위이며 원격 코드 게시 허가는 별도로 남는다.
 
 모델 배정은 아스트라 `gpt-6-astra`, 설계 솔 `gpt-6-sol`, 구현 역할 테라는 별도 `gpt-6-sol`, 독립 검수 루나 `gpt-6-luna`다. 현재 도구에 `gpt-6-terra`가 없어 그 식별자를 사용하지 않는다. 새 작업에 GPT-5.6은 호출하지 않는다. [개발 모델](Development-Model)에 현재 운영 기준을 정리했다.
 
-이전 [문서 변경 요청 #4](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/4)와 그 이전 게시 상태는 역사로 유지한다. 이번 [문서 변경 요청 #5](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/5)의 원격 병합 개정은 `9d3e2573cf4a1b6646c4332b349a2a988f8dd827`이다.
+이전 [문서 변경 요청 #4](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/4)와 그 이전 게시 상태는 역사로 유지한다. [문서 변경 요청 #5](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/5)의 원격 병합 개정은 `9d3e2573cf4a1b6646c4332b349a2a988f8dd827`이고, [문서 변경 요청 #6](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/6)의 원격 병합 개정은 `e95bb5169ad2ed08106bd342915d4637a1241263`이다.
