@@ -1,5 +1,11 @@
 # 위키 게시 상태
 
+## 2026-10-03 R3 두 문서 병합과 실행 전 실패
+
+[변경 요청 9번](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/9)은 [R3 복구 계약](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/d2f49e4a1ed5843ae803d23c328d39f00e51d01f/docs/specs/work-contracts/2026-10-03-q0-r3-expired-generation-recovery.md)과 [R3 공개권위](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/d2f49e4a1ed5843ae803d23c328d39f00e51d01f/docs/approvals/2026-10-03-q0-execution-public-authority-r3.json)만 병합했다. 병합 개정은 `d2f49e4a1ed5843ae803d23c328d39f00e51d01f`다. 게임 코드와 원시 실행 증거는 게시하지 않았다.
+
+R3는 계획을 한 번 소비한 뒤 첫 실행 전 입력 검사에서 정상 정적 기대행 파일을 잘못 거부해 종료했다. 실제 시험 실행과 결과는 0이며, 이 게시를 회귀 성공으로 간주하지 않는다. R4 복구는 로컬 준비이며 새 키나 새 실행 권한을 발급한 상태가 아니다. 아래 R2 준비 상태는 당시 이력이다.
+
 ## 2026-10-03 Q0 문서 병합과 회귀 복구 준비
 
 [변경 요청 7번](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/7)은 Q0 기본 실행 계약과 R1 공개권위를, [변경 요청 8번](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/8)은 R2 복구 계약과 새 공개권위를 각각 두 문서로 원격 병합했다. R2 병합 개정은 `428a7fd710123dad19775e904108440afab1046e`다. [기본 계약](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/428a7fd710123dad19775e904108440afab1046e/docs/specs/work-contracts/2026-10-02-q0-trusted-child-execution.md)과 [R2 복구 계약](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/428a7fd710123dad19775e904108440afab1046e/docs/specs/work-contracts/2026-10-03-q0-r2-schema-and-issuance-recovery.md)의 권위를 유지한다.
