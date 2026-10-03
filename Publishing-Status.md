@@ -1,5 +1,13 @@
 # 위키 게시 상태
 
+## 2026-10-03 Q0 문서 병합과 회귀 복구 준비
+
+[변경 요청 7번](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/7)은 Q0 기본 실행 계약과 R1 공개권위를, [변경 요청 8번](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/8)은 R2 복구 계약과 새 공개권위를 각각 두 문서로 원격 병합했다. R2 병합 개정은 `428a7fd710123dad19775e904108440afab1046e`다. [기본 계약](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/428a7fd710123dad19775e904108440afab1046e/docs/specs/work-contracts/2026-10-02-q0-trusted-child-execution.md)과 [R2 복구 계약](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/428a7fd710123dad19775e904108440afab1046e/docs/specs/work-contracts/2026-10-03-q0-r2-schema-and-issuance-recovery.md)의 권위를 유지한다.
+
+R1 서명 전 실패와 R2 서명 후 큐 만료는 각각 보존한다. R2는 서명·독립 검수까지 완료했지만 계획 소비·아홉 회 회귀 시험은 수행하지 않았다. 사용자의 시험 실행 승인은 기존 큐 기한 이후에 도착했다. 같은 시험 범위의 R3 복구는 로컬 준비이며 새 운영키 승인·새 실행·새 공개권위 게시를 완료한 것이 아니다. 이 위키 갱신은 탐색 보기의 상태 보고이며 게임 코드·원시 시험 자료·로컬 R3 명세를 원격에 게시하지 않는다.
+
+아래 항목은 각 작성 당시의 게시 이력이다.
+
 ## 2026-09-29 GPT-6 후속 문서·검증 증거 병합 완료
 
 사용자가 문서 91개와 결과·선택·지문 데이터 46개, 총 137개를 정확히 승인했다. [변경 요청 #3](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/3)을 원본 개정 a201f94d63a5769ece032c9e442128ca3352cde8로 원격 main에 병합했다. 실제 병합 개정은 4d864484f75939dcf9c93c055d296613cf1ba1dd이다. 게임 코드·설정·실행 도구·원시 로그는 포함하지 않았다. 아래 게시 대기·인증 차단은 당시 이력이다.

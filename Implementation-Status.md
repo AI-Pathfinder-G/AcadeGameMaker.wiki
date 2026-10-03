@@ -1,5 +1,15 @@
 # 현재 구현 상태
 
+## 2026-10-03 Q0 후속 실행 상태
+
+[변경 요청 7번](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/7)과 [변경 요청 8번](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/8)의 공개권위·계약 문서는 원격 병합됐다. R2에서는 실제 단명 키 한 개의 발급·계획 서명·발급기 종료와 서명 후 독립 검수를 완료했다. 실행 큐는 사용자 승인 대기 중 준비 기한이 만료됐으며, 계획 소비와 실제 회귀 시험은 모두 0이다.
+
+사용자는 같은 로컬 아홉 회 회귀 시험, 시험 건수 합계 1,654건의 실행을 승인했다. 승인 도착 시 기존 큐가 만료되어 R3 복구를 로컬에서 준비한다. 해당 시험 승인에는 새 운영키 발급이 포함되지 않았으며, 기존 서명·큐 신원·기한을 재사용하거나 연장하지 않는다. 새 세대 실행·게임 코드 게시·전체 게임 수용을 완료한 상태로 표시하지 않는다.
+
+아래 C3·C4 수용 기록은 당시 동결된 v19 소스의 증거다. 현재 Q0 복제본의 미실행 회귀 결과를 대신하지 않는다.
+
+## 2026-10-01 게시된 수용 기록
+
 정리 기준: 2026-10-01. 이 위키는 게시·탐색용 보기다. 캐논·결정 기록·승인 명세가 실제 동작과 승인 범위를 소유한다.
 
 [C3·C4 문서 게시 근거 색인](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/verification/2026-10-01-c3-c4-publication-evidence-index.md), [최종 공동 수용](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/approvals/2026-10-01-c3-c4-v15-joint-final-integration-acceptance.md), [독립 검수](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/verification/2026-10-01-c3-c4-v15-final-independent-luna-review.md)를 [변경 요청 #5](https://github.com/AI-Pathfinder-G/AcadeGameMaker/pull/5)로 병합했다. 이번 변경 요청에는 문서 35개만 포함했다. 게임 코드·자산·설정·원시 Unity 결과·QA 실행 도구는 게시하지 않았다. 원본과 게시본의 차이는 [바이트 대조표](https://github.com/AI-Pathfinder-G/AcadeGameMaker/blob/main/docs/verification/2026-10-01-c3-c4-final-publication-byte-map.md)에 기록했다.
